@@ -87,5 +87,5 @@ Unofficial, and not affiliated with 2K. Use at your own risk.
 
 ## Licence
 
-MIT, see [LICENSE](LICENSE). This covers the patcher only, not BioShock 2 or any of
-its files.
+[CC0 1.0](LICENSE): public domain, so do whatever you like with it, no credit
+needed. This covers the patcher only, not BioShock 2 or any of its files.
