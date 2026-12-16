@@ -84,3 +84,8 @@ and `--no-hum`. If a level won't load, uninstall and please report which one.
    now points at the real one.
 
 Unofficial, and not affiliated with 2K. Use at your own risk.
+
+## Licence
+
+MIT, see [LICENSE](LICENSE). This covers the patcher only, not BioShock 2 or any of
+its files.
