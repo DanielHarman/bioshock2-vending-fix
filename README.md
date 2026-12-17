@@ -83,6 +83,8 @@ and `--no-hum`. If a level won't load, uninstall and please report which one.
    class that doesn't exist and was switched off when the levels were built. It
    now points at the real one.
 
+For the file formats and the details, see [TECHNICAL.md](TECHNICAL.md).
+
 Unofficial, and not affiliated with 2K. Use at your own risk.
 
 ## Licence
